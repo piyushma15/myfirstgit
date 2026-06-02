@@ -1,2 +1,2 @@
 # myfirstgit
-this is my first repo in igit
+this is my first repo in git
